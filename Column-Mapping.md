@@ -19,6 +19,7 @@ private String firstName;
 | ... |  Jack | ... |
 | ... | Mary | ... |
 | ... | Mike | ... |
+Please know that the value in the *name* parameter is case-sensitive.
 
 ### Map by column index
 For some CSV files, it is possible that it doesn't contain the header line. But you still can use column index to handle the mapping, like
