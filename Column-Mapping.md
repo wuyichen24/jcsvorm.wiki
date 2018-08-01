@@ -1,4 +1,5 @@
-In jcsvorm, it uses *@CsvColumn* anntation to handle the mapping between a field in java and a column in CSV file and there are 2 ways to handle the mapping:
+In jcsvorm, it uses *@CsvColumn* annotation to handle the mapping between a field in java and a column in CSV file. 
+There are 2 ways to handle the mapping:
 - Map by column name
 - Map by column index
 
