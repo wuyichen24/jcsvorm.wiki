@@ -43,3 +43,33 @@ private String lastName;
 | ... | Mike | Uiler |... |
 
 Please know that *pos* parameter is 0-base.
+
+### The acceptable types of fields in the current version
+
+Currently, jcsvorm accepts most of primitive types and their wrapper classes, and also it accepts String and time-related classes, there is the list of accepted types:
+
+**Primitive Types**
+
+| Primitive Type | Wrapper Class | 
+| - | - |
+| int | Integer |
+| long | Long |
+| double | Double |
+| float | Float |
+| short | Short |
+| char | Character |
+| boolean | Boolean |
+
+** Other Types**
+
+| Class | 
+| - |
+| String |
+| java.util.Calendar |
+| java.util.Date |
+| java.sql.Date |
+| java.sql.Timestamp |
+| java.time.LocalDate | 
+| java.time.LocalDateTime |
+
+If you try to use the column mapping on a fieid which the type is other than this list, the jcsvorm will throw exception.
