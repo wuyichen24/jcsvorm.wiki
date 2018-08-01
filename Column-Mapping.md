@@ -19,3 +19,22 @@ private String firstName;
 | ... |  Jack | ... |
 | ... | Mary | ... |
 | ... | Mike | ... |
+
+### Map by column index
+For some CSV files, it is possible that it doesn't contain the header line. But you still can use column index to handle the mapping, like
+
+```java
+@CsvColumn(pos = 0)
+private String firstName;
+
+@CsvColumn(pos = 1)
+private String lastName;
+```
+
+**In CSV**
+
+| ... | ... | ... | ... |
+| - | - | - | - |
+| ... |  Jack | Motis |... |
+| ... | Mary | Sabery |... |
+| ... | Mike | Uiler |... |
