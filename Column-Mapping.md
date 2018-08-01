@@ -60,7 +60,7 @@ Currently, jcsvorm accepts most of primitive types and their wrapper classes, an
 | char | Character |
 | boolean | Boolean |
 
-** Other Types**
+**Other Types**
 
 | Class | 
 | - |
@@ -72,4 +72,4 @@ Currently, jcsvorm accepts most of primitive types and their wrapper classes, an
 | java.time.LocalDate | 
 | java.time.LocalDateTime |
 
-If you try to use the column mapping on a fieid which the type is other than this list, the jcsvorm will throw exception.
+If you try to use this column mapping functionality on a field which the type is other than this list, the jcsvorm will throw exception.
