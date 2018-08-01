@@ -14,11 +14,12 @@ private String firstName;
 
 **In CSV**
 
-| ... | first name | ... |
+|...|first name | ... |
 | - | - | - |
 | ... |  Jack | ... |
 | ... | Mary | ... |
 | ... | Mike | ... |
+
 Please know that the value in the *name* parameter is case-sensitive.
 
 ### Map by column index
