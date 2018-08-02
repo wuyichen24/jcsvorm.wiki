@@ -23,7 +23,7 @@ For reading a CSV file, there are 2 rules for the parameters in the @CsvColumn a
 #### The order of columns
 There are 2 ways you can decide the order of the columns in your CSV file.
 - Based on the *pos* parameters in the @CsvColumn annotation.
-- Based on the order of header list.
+- Based on the order of header list as you provided.
 
 #### Based on *pos* parameter
 If you want to write a CSV file and use *pos* parameter to decide the order of columns, you can need to call the function like
