@@ -19,6 +19,13 @@ For reading a CSV file, there are 2 rules for the parameters in the @CsvColumn a
 - If you specify a CSV file has a header line, the @CsvColumn must have at least one parameter, either *name* or *pos*. But if both *name* and *pos* have been specified, the *name* parameter has higher priority and will be used for mapping the columns.
 - If you specify a CSV file doesn't have a header line, the @CsvColumn must have *pos* parameter, but *name* parameter is optional.
 
+If one column is mandatory, you can use *required* parameter to do the check, like 
+```
+@CsvColumn(name = "Salary", required = true)
+private int salary;
+```
+When you read a CSV file, but the *Salary* column is missing in the CSV file, the function will throw an exception.
+
 ### Write
 #### The order of columns
 There are 2 ways you can decide the order of the columns in your CSV file.
