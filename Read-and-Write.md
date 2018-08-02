@@ -27,7 +27,7 @@ private int salary;
 ```
 When you read a CSV file, but the *Salary* column is missing in the CSV file, the function will throw an exception.
 
-#### Parse date time column
+#### Parse a date time column
 If one column is in any time-related format, you can use *format* parameter to specify the format of date time for parsing it, like
 ```java
 @CsvColumn(pos = 2, format="yyyy-MM-dd")
