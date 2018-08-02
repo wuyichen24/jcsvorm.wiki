@@ -18,3 +18,33 @@ There are three parameters:
 For reading a CSV file, there are 2 rules for the parameters in the @CsvColumn annotation.
 - If you specify a CSV file has a header line, the @CsvColumn must have at least one parameter, either *name* or *pos*. But if both *name* and *pos* have been specified, the *name* parameter has higher priority and will be used for mapping the columns.
 - If you specify a CSV file doesn't have a header line, the @CsvColumn must have *pos* parameter, but *name* parameter is optional.
+
+### Write
+#### The order of columns
+There are 2 ways you can decide the order of the columns in your CSV file.
+- Based on the *pos* parameters in the @CsvColumn annotation.
+- Based on the order of header list.
+
+#### Based on *pos* parameter
+If you want to write a CSV file and use *pos* parameter to decide the order of columns, you can need to call the function like
+```java
+CsvFactory.writeCsv(stringList, "data/output.csv", HeaderOption.WITH_HEADER);
+```
+There are three parameters:
+- The first parameter is the list of objects you want to export.
+- The second parameter is the path of the CSV file.
+- The third parameter is the header option.
+
+For writing a CSV file by *pos* parameters, there are some rules for *pos* parameters:
+- The *pos* parameters should start at 0 
+- The *pos* parameters should be ordinal numbers and sequential.
+- The *pos* parameters should not be repeated.
+For example:
+```
+0,1,2,3,4,5     // ok
+-3,-1,0         // not good, pos doesn't start from 0
+0,1,2,3,5       // not good, pos is not sequential
+0,1,2,3,3,4,5   // not good, pos is repeated
+```
+
+#### Based on the order of header list
