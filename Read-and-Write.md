@@ -27,6 +27,13 @@ private int salary;
 ```
 When you read a CSV file, but the *Salary* column is missing in the CSV file, the function will throw an exception.
 
+#### Parse date time column
+If one column is in any time-related format, you can use *format* parameter to specify the format of date time for parsing that column, like
+```java
+@CsvColumn(pos = 2, format="yyyy-MM-dd")
+private Date dob;
+```
+
 ### Write
 #### The order of columns
 There are 2 ways you can decide the order of the columns in your CSV file.
