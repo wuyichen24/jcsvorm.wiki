@@ -69,3 +69,17 @@ List<String> headerList = Arrays,asList("header1", "header2", "header3")
 CsvFactory.writeCsv(userList, "data/output2.csv", headerList, HeaderOption.WITH_HEADER);
 ```
 You can see there is one more parameter *headerList*. You can put few headers into the list so that only selected columns will be exported. Please make sure that each name in the header list should be mapped to the *name* parameter in the *@CsvColumn* annotation, any unmapped name will cause the function to throw an exception.
+
+#### Write a date time column
+You can also use *format* parameter to specify how to write that date time column, like
+```java
+@CsvColumn(name = "Birthday", format="yyyy-MM-dd")
+private Date dob;
+```
+So the CSV file will look like
+
+| ... | Birthday | ... |
+| - | - | - |
+| ... | 1965-12-19 | ... |
+| ... | 1978-03-20 | ... |
+| ... | 1999-01-24 | ... |
