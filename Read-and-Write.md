@@ -48,7 +48,6 @@ For example:
 ```
 
 #### Based on the order of header list
-#### Based on the order of header list
 You can also provide a list of header name when you try to write a CSV file, the order of columns in the CSV will be based on the order of headers in the list, like
 ```java
 List<String> headerList = Arrays,asList("header1", "header2", "header3")
