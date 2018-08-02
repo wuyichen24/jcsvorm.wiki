@@ -6,3 +6,5 @@
 - [Read and Write](https://github.com/wuyichen24/jcsvorm/wiki/Read-and-Write)
    - [Read](https://github.com/wuyichen24/jcsvorm/wiki/Read-and-Write#read)
    - [Write](https://github.com/wuyichen24/jcsvorm/wiki/Read-and-Write#write)
+- Releases
+   - [v1.1](https://github.com/wuyichen24/jcsvorm/releases/tag/v1.1)
