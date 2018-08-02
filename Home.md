@@ -51,3 +51,13 @@ CsvFactory.writeCsv(studentList, "data/output.csv", HeaderOption.WITH_HEADER);
 ```
 
 ## Table of Contents
+- [Overview](https://github.com/wuyichen24/jcsvorm/wiki)
+- [Getting Started](https://github.com/wuyichen24/jcsvorm/wiki/Getting-Started)
+- [Column Mapping](https://github.com/wuyichen24/jcsvorm/wiki/Column-Mapping)
+   - [Map by name](https://github.com/wuyichen24/jcsvorm/wiki/Column-Mapping#map-by-column-name)
+   - [Map by index](https://github.com/wuyichen24/jcsvorm/wiki/Column-Mapping#map-by-column-index)
+- [Read and Write](https://github.com/wuyichen24/jcsvorm/wiki/Read-and-Write)
+   - [Read](https://github.com/wuyichen24/jcsvorm/wiki/Read-and-Write#read)
+   - [Write](https://github.com/wuyichen24/jcsvorm/wiki/Read-and-Write#write)
+- Releases
+   - [v1.1](https://github.com/wuyichen24/jcsvorm/releases/tag/v1.1)
