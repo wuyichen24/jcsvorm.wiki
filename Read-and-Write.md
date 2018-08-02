@@ -16,5 +16,5 @@ There are three parameters:
 - The third parameter is the header option.
 
 For reading a CSV file, there are 2 rules for the parameters in the @CsvColumn annotation.
-- If you specify a CSV file has a header line, the @CsvColumn must have at least one parameter, either *name* or *pos*.
+- If you specify a CSV file has a header line, the @CsvColumn must have at least one parameter, either *name* or *pos*. But if both *name* and *pos* have been specified, the *name* parameter has higher priority and will be used for mapping the columns.
 - If you specify a CSV file doesn't have a header line, the @CsvColumn must have *pos* parameter, but *name* parameter is optional.
