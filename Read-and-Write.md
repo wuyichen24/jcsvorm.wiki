@@ -36,7 +36,7 @@ There are three parameters:
 - The third parameter is the header option.
 
 For writing a CSV file by *pos* parameters, there are some rules for *pos* parameters:
-- The *pos* parameters should start at 0 
+- The *pos* parameters should start at 0.
 - The *pos* parameters should be ordinal numbers and sequential.
 - The *pos* parameters should not be repeated.
 For example:
